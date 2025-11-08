@@ -35,12 +35,11 @@ This project is a TypeScript-based test automation suite using Playwright for en
 ## Project Structure
 
 ```
-playwright-test-suite/
-├── src/
-│   ├── pages/          # Page Object Model classes
-│   ├── utils/      # Text constants and other shared data
-│   │   └── TextConstants.ts  # Centralized text for verification
-│   └── tests/          # Test files
+TS_PLAYWRIGHT/
+├── pages/          # Page Object Model classes
+├── utils/      # Text constants and other shared data
+│   └── TextConstants.ts  # Centralized text for verification
+│── tests/          # Test files
 ├── playwright.config.ts  # Playwright configuration
 ├── package.json
 ├── README.md
