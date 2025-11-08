@@ -38,13 +38,12 @@ This project is a TypeScript-based test automation suite using Playwright for en
 playwright-test-suite/
 ├── src/
 │   ├── pages/          # Page Object Model classes
-│   ├── constants/      # Text constants and other shared data
+│   ├── utils/      # Text constants and other shared data
 │   │   └── TextConstants.ts  # Centralized text for verification
 │   └── tests/          # Test files
 ├── playwright.config.ts  # Playwright configuration
 ├── package.json
 ├── README.md
-└── tsconfig.json       # TypeScript configuration
 ```
 
 - `pages/`: Contains POM classes (e.g., `HomePage.ts`, `LoginPage.ts`) with methods for interacting with page elements.
